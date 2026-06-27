@@ -138,4 +138,26 @@ This analysis connects directly to other components of my fellowship submission:
 
 
 Together, these pieces form a cohesive narrative:
-I have been thinking about digital harm for decades, and I am now applying that experience to AI safety.
+I have been thinking about digital harm for decades, and I am now applying that experience to AI online-harms-governance/
+
+│
+├── README.md
+│
+├── article/
+│   ├── regulating-hate-speech.pdf
+│   └── regulating-hate-speech.md
+│
+├── analysis/
+│   ├── connection-to-ai-safety.md
+│   ├── governance-lessons.md
+│   └── risk-frameworks.md
+│
+├── notes/
+│   ├── reflections-2026.md
+│   └── future-directions.md
+│
+└── resources/
+    ├── citations.bib
+    └── related-research.md
+
+
